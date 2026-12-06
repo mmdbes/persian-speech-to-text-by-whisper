@@ -1,12 +1,4 @@
----
-title: Persian Whisper ASR
-emoji: 🇮🇷🎙️
-colorFrom: pink
-colorTo: blue
-sdk: streamlit  
-app_file: app.py
-pinned: false
----
+
 
 # 🇮🇷 اپلیکیشن تبدیل گفتار به نوشتار فارسی (Whisper)
 
