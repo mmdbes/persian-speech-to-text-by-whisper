@@ -1,0 +1,6 @@
+transformers
+torch
+accelerate
+streamlit
+torchcodec
+ffmpeg-python
